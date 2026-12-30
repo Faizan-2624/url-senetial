@@ -1,0 +1,65 @@
+{
+  "dataset_rows": 235370,
+  "split_counts": {
+    "train": 164769,
+    "test": 35806,
+    "val": 34795
+  },
+  "phishing_label": 0,
+  "legitimate_label": 1,
+  "tfidf_lr_classes": [
+    0,
+    1
+  ],
+  "tfidf_lr_phish_prob_index": 0,
+  "rf_lex_classes": [
+    0,
+    1
+  ],
+  "rf_lex_phish_prob_index": 0,
+  "lexical_features": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "num_dots",
+    "num_hyphens",
+    "num_digits",
+    "num_subdomains",
+    "has_at_symbol",
+    "has_percent_encoding",
+    "num_percent_tokens",
+    "is_ip_hostname",
+    "is_https"
+  ],
+  "random_state": 42,
+  "primary_model": "model_tfidf_lr.joblib",
+  "comparison_model": "model_rf_lexical.joblib",
+  "risk_bands": {
+    "low_max": 0.3,
+    "high_min": 0.7,
+    "labels": {
+      "low": "Low Risk",
+      "medium": "Medium Risk",
+      "high": "High Risk"
+    }
+  },
+  "test_metrics": {
+    "tfidf_lr": {
+      "Accuracy": 0.9961,
+      "Phishing Precision": 1.0,
+      "Phishing Recall": 0.9911,
+      "Phishing F1": 0.9955,
+      "Phishing ROC-AUC": 0.9985,
+      "Phishing PR-AUC": 0.9989
+    },
+    "rf_lexical": {
+      "Accuracy": 0.9979,
+      "Phishing Precision": 0.9998,
+      "Phishing Recall": 0.9954,
+      "Phishing F1": 0.9976,
+      "Phishing ROC-AUC": 0.9984,
+      "Phishing PR-AUC": 0.9988
+    }
+  }
+}

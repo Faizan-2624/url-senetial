@@ -1,0 +1,18 @@
+# Large datasets and generated CSVs
+*.csv
+
+# Python / Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+.env
+.streamlit/secrets.toml
+
+# OS clutter
+.DS_Store
+Thumbs.db
